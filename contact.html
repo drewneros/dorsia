@@ -15,7 +15,7 @@
 .contact .ways div{display:flex;flex-direction:column;gap:var(--s2)}
 .contact .ways p{margin:0;color:var(--muted)}
 .contact .form{grid-column:6 / span 7}
-@media (max-width:900px){.contact .ways,.contact .form{grid-column:1 / -1}}
+@media (max-width:900px){.contact .ways,.contact .form{grid-column:1 / -1}.contact.tasting .form{order:-1}}
 </style>
 </head>
 <body>
@@ -23,8 +23,8 @@
 <main class="page gutter">
   <div class="wrap">
     <div class="page-head">
-      <h1>Speak to your host</h1>
-      <p>Orders, larger tins, company gifts, a tasting at the Dorsiah Lounge. One person in Milano takes care of it.</p>
+      <h1 id="c-title">Speak to your host</h1>
+      <p id="c-intro">Orders, larger tins, company gifts, a tasting at the Dorsiah Lounge. One person in Milano takes care of it.</p>
     </div>
     <div class="contact">
       <div class="ways">
@@ -48,7 +48,10 @@
 (function(){
   var f=document.getElementById('cform'), out=document.getElementById('c-out');
   // ?topic=tasting (the Lounge "Book a tasting" buttons) preselects the tasting topic
-  if(/[?&]topic=tasting/.test(location.search)){var tp=document.getElementById('c-topic');[].some.call(tp.options,function(o){if(/tasting/i.test(o.text)){o.selected=true;return true}});}
+  if(/[?&]topic=tasting/.test(location.search)){var tp=document.getElementById('c-topic');[].some.call(tp.options,function(o){if(/tasting/i.test(o.text)){o.selected=true;return true}});
+    document.getElementById('c-title').textContent='Book a tasting';document.title='Dorsiah Book a tasting';
+    document.getElementById('c-intro').textContent='A private tasting at the Dorsiah Lounge in Milano, by appointment. Tell us when you would like to come and how many guests.';
+    document.querySelector('.contact').classList.add('tasting');}
   f.addEventListener('submit',function(e){
     e.preventDefault();
     var bad=[].filter.call(f.querySelectorAll('[required]'),function(x){return !x.value.trim()});
