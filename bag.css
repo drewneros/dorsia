@@ -10,7 +10,7 @@
 .bag.open[hidden]{visibility:visible}
 .bag-head{display:flex;align-items:center;justify-content:space-between;gap:var(--s4);padding:var(--s5);border-bottom:1px solid var(--stone)}
 .bag-head h2{font-family:var(--display);font-weight:var(--w-display);font-size:var(--t-card);line-height:1.2;margin:0}
-.bag-close{font:inherit;font-size:var(--t-label);letter-spacing:.16em;text-transform:uppercase;background:transparent;border:1px solid var(--stone);border-radius:var(--r-inner);padding:8px 12px;color:var(--brown);cursor:pointer}
+.bag-close{font:inherit;font-size:14px;letter-spacing:.02em;background:transparent;border:1px solid var(--stone);border-radius:var(--r-inner);padding:8px 12px;color:var(--brown);cursor:pointer}
 .bag-body{flex:1;overflow-y:auto;padding:0 var(--s5)}
 .bag-items{list-style:none;margin:0;padding:0}
 .bag-item{display:grid;grid-template-columns:64px minmax(0,1fr) auto;gap:var(--s4);align-items:center;padding-block:var(--s5);border-bottom:1px solid var(--stone)}
@@ -22,7 +22,7 @@
 .bag-qty button{font:inherit;width:32px;height:32px;background:transparent;border:0;color:var(--brown);cursor:pointer;font-size:var(--t-body)}
 .bag-qty output{min-width:24px;text-align:center;font-size:var(--t-small);font-variant-numeric:tabular-nums}
 .bag-side{display:flex;flex-direction:column;align-items:flex-end;gap:var(--s2);font-size:var(--t-small);font-variant-numeric:tabular-nums}
-.bag-remove{font:inherit;font-size:var(--t-label);letter-spacing:.12em;text-transform:uppercase;background:none;border:0;padding:0;color:var(--muted);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.bag-remove{font:inherit;font-size:14px;letter-spacing:.02em;background:none;border:0;padding:0;color:var(--muted);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .bag-gift{display:flex;flex-direction:column;gap:var(--s2);padding-block:var(--s5)}
 .bag-gift label{display:flex;align-items:center;gap:var(--s3);font-size:var(--t-small);cursor:pointer}
 .bag-gift input[type=checkbox]{width:18px;height:18px;accent-color:var(--brown)}

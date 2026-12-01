@@ -25,7 +25,7 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--ivory);color:var(--brown);font-family:var(--body);font-weight:300;font-size:var(--t-body);line-height:1.65}
 .gutter{padding-left:max(22px,env(safe-area-inset-left,0px));padding-right:max(22px,env(safe-area-inset-right,0px))}
-.eyebrow{font-size:var(--t-label);letter-spacing:.2em;text-transform:uppercase;color:var(--muted);font-weight:400}
+.eyebrow{font-size:14px;letter-spacing:.02em;color:var(--muted);font-weight:400}
 .btn{display:inline-flex;align-items:center;justify-content:center;font:inherit;font-size:var(--t-label);font-weight:400;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;
   padding:14px 24px;border-radius:var(--r-inner);border:1px solid var(--brown);background:var(--brown);color:var(--ivory);cursor:pointer;transition:background .2s,color .2s,border-color .2s}
 .btn:hover{background:#0F0E0C;border-color:#0F0E0C}
@@ -42,10 +42,10 @@ body{margin:0;background:var(--ivory);color:var(--brown);font-family:var(--body)
 @media (prefers-reduced-transparency:reduce){.sitebar{background:var(--bar)!important}}
 
 /* Footer: sand, fading in from the ivory page above (Drew 21 Oct: no brown section backgrounds) */
-.foot{background:linear-gradient(in oklab to bottom,var(--ivory) 0,var(--sand) 160px)!important;padding-top:160px!important}
+.foot{background:linear-gradient(in oklab to bottom,var(--ivory) 0,var(--sand) 96px)!important;padding-top:96px!important}
 
 /* Delivery strip: one quiet line above the menu, every page */
-.strip{margin:0;padding-top:10px;text-align:center;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+.strip{margin:0;padding-top:10px;text-align:center;font-size:13px;letter-spacing:.02em;color:var(--muted)}
 .strip + .sitebar-in .nav{padding-top:14px}
 
 /* Motion (motion.js): things rise into place as they reach the screen, pictures unveil. Nothing is hidden unless motion.js runs and motion is allowed. */
@@ -102,7 +102,7 @@ figure img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
 .card-art svg{width:58%;height:auto;filter:drop-shadow(0 12px 18px rgba(30,28,25,.2));transition:transform .5s cubic-bezier(.2,.7,.2,1)}
 .card-name{font-family:var(--display);font-weight:var(--w-display);font-size:var(--t-card);line-height:1.25;padding-inline:var(--s3)}
 .card-line{font-size:var(--t-small);color:var(--muted);padding-inline:var(--s3)}
-.card-price{font-size:var(--t-label);letter-spacing:.16em;text-transform:uppercase;padding-top:var(--s2)}
+.card-price{font-size:14px;letter-spacing:.02em;padding-top:var(--s2)}
 @media (hover:hover){.card:hover{background:var(--stone)}.card:hover .card-art svg{transform:translateY(-4px) rotate(-4deg)}}
 .card:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 @media (max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.card-name{font-size:18px}}
@@ -112,3 +112,6 @@ figure img{transition:transform .9s cubic-bezier(.2,.7,.2,1)}
   .editions button,.tabs button,.grain .gtabs button{min-height:44px}
   .crumb,.facts span a{display:inline-flex;align-items:center;min-height:44px}
 }
+
+/* heading kept for screen readers and the page outline, not shown (Drew 1 Dec) */
+.sr{position:absolute!important;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;margin:0}
